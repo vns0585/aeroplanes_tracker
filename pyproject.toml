@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "aircraft-tracker"
+name = "aeroplanes_tracker"
 version = "0.1.0"
 description = ""
 authors = ["Viktor Smirnov <tin.r@mail.ru>"]

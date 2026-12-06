@@ -10,6 +10,9 @@ class JsonSaver(BaseSaver):
     def __init__(self, file_path: str = "data/aeroplanes.json") -> None:
         self.file_path = file_path
         if not os.path.exists(self.file_path):
+            dir_path = os.path.dirname(self.file_path)
+            if dir_path:
+                os.makedirs(dir_path, exist_ok=True)
             with open(file_path, "w", encoding="utf-8") as file:
                 json.dump([], file)
 
